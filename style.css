@@ -1,0 +1,379 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    overflow-x: hidden;
+    position: relative;
+    min-height: 100vh;
+}
+
+/* Lingkaran Dekoratif di Background (Disesuaikan untuk Tema Gelap) */
+.bg-circle {
+    position: fixed;
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(60px);
+    opacity: 0.25; 
+}
+.circle-1 {
+    width: 300px;
+    height: 300px;
+    background: #3b82f6; 
+    top: -50px;
+    right: -50px;
+}
+.circle-2 {
+    width: 250px;
+    height: 250px;
+    background: #10b981; 
+    bottom: 50px;
+    left: -50px;
+}
+
+/* Container Utama */
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Gaya Utama Floating Card - Edisi Dark Mode Glassmorphism */
+.floating-card {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(12px); 
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08); 
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efek Hover Desktop */
+@media (min-width: 601px) {
+    .floating-card:hover {
+        transform: translateY(-8px);
+        border-color: rgba(255, 255, 255, 0.15);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4), 0 10px 20px rgba(0, 0, 0, 0.3);
+    }
+}
+
+/* Hero Section */
+.hero-card {
+    text-align: center;
+    padding: 50px 30px;
+}
+.profile-img img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    margin-bottom: 20px;
+}
+.highlight {
+    color: #60a5fa; /* Biru terang agar kontras di tema gelap */
+}
+.subtitle {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    margin-top: 5px;
+}
+
+/* Judul Section */
+h2 {
+    font-size: 1.5rem;
+    color: #f8fafc; /* Judul putih terang */
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.7;
+    color: #94a3b8; /* Teks paragraf sedikit abu agar nyaman dibaca */
+}
+
+/* Grid Proyek */
+.projects-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+.project-item {
+    background: rgba(15, 23, 42, 0.6); /* Kotak proyek lebih gelap */
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 4px solid #3b82f6;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+}
+.project-item h3 {
+    margin-bottom: 5px;
+    color: #f1f5f9;
+}
+.project-item p {
+    color: #94a3b8;
+}
+
+/* Tags Keahlian */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.skill-tag {
+    background: rgba(51, 65, 85, 0.8); /* Abu-abu gelap */
+    color: #e2e8f0;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Tombol & Kontak */
+.floating-btn {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
+    transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+    margin-bottom: 25px;
+    width: 100%;
+    max-width: 200px;
+}
+.floating-btn:hover {
+    background: #2563eb;
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
+}
+.floating-btn:active {
+    transform: scale(0.98);
+}
+
+.contact-links {
+    display: flex;
+    gap: 20px;
+}
+.contact-links a {
+    color: #60a5fa;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 0;
+}
+.contact-links a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+/* SPOTIFY WIDGET - STYLE SPOTIFY ASLI                 */
+
+
+.spotify-card {
+    background: #121212;
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 20px;
+}
+
+.spotify-container {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.spotify-album-art {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #282828;
+}
+
+.spotify-album-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.spotify-album-art img.loaded {
+    display: block;
+}
+
+.spotify-album-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: #535353;
+}
+
+.spotify-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.spotify-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.spotify-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #b3b3b3;
+    font-weight: 700;
+}
+
+.spotify-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #535353;
+}
+
+.spotify-dot.playing {
+    background: #1db954;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.spotify-title {
+    font-size: 1rem;
+    color: #ffffff;
+    font-weight: 700;
+    margin: 0 0 2px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.spotify-artist {
+    font-size: 0.85rem;
+    color: #b3b3b3;
+    margin: 0 0 10px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.spotify-progress-bar {
+    width: 100%;
+    height: 4px;
+    background: #535353;
+    border-radius: 2px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.spotify-progress-fill {
+    height: 100%;
+    background: #1db954;
+    border-radius: 2px;
+    width: 0%;
+    transition: width 15s linear;
+}
+
+.spotify-controls {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: #b3b3b3;
+    font-size: 1.1rem;
+}
+
+.spotify-play-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000000;
+    font-size: 0.9rem;
+}
+
+.spotify-logo {
+    flex-shrink: 0;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
+
+@media (max-width: 600px) {
+    .spotify-album-art {
+        width: 65px;
+        height: 65px;
+    }
+    .spotify-title { font-size: 0.9rem; }
+    .spotify-card { padding: 15px; }
+}
+
+.social-icons-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.social-icon-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    color: white;
+}
+
+.social-icon-btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+.social-icon-btn.instagram {
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+.social-icon-btn.tiktok {
+    background: #000000;
+}
+
+.social-icon-btn.github {
+    background: #24292e;
+}
+
+.social-icon-btn.discord {
+    background: #5865F2;
+}
