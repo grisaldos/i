@@ -1,4 +1,4 @@
-const LASTFM_API_KEY = '649ce78b8978055dfede5ea684a8b43c';
+const LASTFM_API_KEY = '6b417d69b4ac4516b38433d91859cb7d';
 const LASTFM_USERNAME = 'grisaldos';
 const LASTFM_API_URL = `https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&user=${LASTFM_USERNAME}&api_key=${LASTFM_API_KEY}&format=json&limit=1`;
 
